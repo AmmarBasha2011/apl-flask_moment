@@ -1,0 +1,20 @@
+{
+  "name": "flask_moment",
+  "package": "Flask-Moment",
+  "version": "1.0.0",
+  "title": "مكتبة flask_moment — مكتبة flask_moment للغة APL للغة APL",
+  "description": "مكتبة flask_moment للغة APL. كلمات عربية للغة APL تلف حزمة flask_moment.",
+  "entry": "flask_moment_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Flask-Moment"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_moment"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_moment"
+}
