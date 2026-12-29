@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة flask_moment للغة APL
 
 مكتبة flask_moment للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_moment`.
